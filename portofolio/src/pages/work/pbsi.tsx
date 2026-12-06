@@ -69,12 +69,14 @@ export default function Pbsi() {
 
             <ul className="list-disc list-outside ml-5 text-gray-300 mt-4 space-y-2 leading-relaxed text-justify break-words whitespace-normal marker:text-[#C6FF00]">
               <li>
-                Melakukan penyusunan test case dan test scenario untuk keperluan
-                pengujian aplikasi.
+                Merumuskan test case dan skenario pengujian secara terstruktur
+                dalam lingkungan pengembangan berbasis metode Scrum.
               </li>
               <li>
-                Melakukan pengujian User Acceptance Testing (UAT) melalui
-                pengujian secara manual dan automation menggunakan Selenium.
+                Melakukan pengujian untuk mendukung User Acceptance Testing
+                (UAT), pengujian sistem, dan pengujian fungsional pada setiap
+                sprint melalui pengujian manual dan otomatis menggunakan
+                Selenium.
               </li>
             </ul>
           </div>

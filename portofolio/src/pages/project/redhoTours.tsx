@@ -68,17 +68,19 @@ export default function RedhoTours() {
 
             <ul className="list-disc list-outside ml-5 text-gray-300 mt-4 mb-8 space-y-2 leading-relaxed text-justify break-words whitespace-normal marker:text-[#C6FF00]">
               <li>
-                Menganalisis kebutuhan bisnis (business requirements) untuk
-                memastikan solusi sistem memenuhi ekspektasi dan target
-                penyelesaian operasional.
+                Mengembangkan Aplikasi Web menggunakan Next.js dan Supabase
+                (PostgreSQL) dengan menerapkan metode Waterfall yang mencakup
+                tahap analisis kebutuhan, perancangan sistem (front-end dan
+                back-end), implementasi, hingga pengujian.
               </li>
               <li>
                 System Analyst (Flowchart, Use Case Diagram, Class Diagram,
                 Sequence Diagram, Activity Diagram).
               </li>
               <li>
-                Mengembangkan aplikasi web menggunakan Next.js dan Supabase
-                (PostgreSQL) mencakup perancangan frontend dan back-end.
+                Menganalisis kebutuhan bisnis untuk memastikan solusi sistem
+                memenuhi harapan dan target penyelesaian operasional secara
+                sistematis.
               </li>
             </ul>
 
