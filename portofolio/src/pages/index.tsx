@@ -699,6 +699,45 @@ export default function Home() {
                     </svg>
                   </Link>
                 </div>
+                <div
+                  className="bg-white/5 border border-white/10 p-5 md:p-6 rounded-2xl shadow-lg min-h-[260px] md:min-h-[280px] flex flex-col justify-between group hover:border-[#C6FF00]/50 hover:bg-white/10 hover:-translate-y-1 transition-all duration-300 relative z-10 backdrop-blur-sm animate-fade-in-up"
+                  style={{ animationDelay: "300ms" }}
+                >
+                  <div>
+                    <h3 className="font-bold text-lg md:text-xl mb-2 text-white group-hover:text-[#C6FF00] transition-colors duration-300">
+                      Aplikasi Catatan
+                    </h3>
+                    <p className="text-sm text-gray-400 mb-4 leading-relaxed">
+                      Aplikasi catatan sederhana dengan fitur pencarian, label
+                      dan pengingat yang dapat di install di berbagai platform.
+                    </p>
+                    <p className="text-sm text-gray-400">
+                      Key Skills:{" "}
+                      <span className="text-gray-300">
+                        Web Development, HTML, CSS, JavaScript, PWA
+                      </span>
+                    </p>
+                  </div>
+                  <Link
+                    href="/project/appCatatan"
+                    className="mt-5 md:mt-6 border border-white/20 text-white py-2 px-4 rounded-lg group-hover:bg-[#C6FF00] group-hover:text-black group-hover:border-[#C6FF00] transition-all duration-300 inline-flex items-center justify-between font-semibold text-sm"
+                  >
+                    View Detail
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </Link>
+                </div>
               </>
             )}
 
